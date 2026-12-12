@@ -8,6 +8,8 @@ The claim [1,1] concerns the number of nonconstant periodic orbits in the positi
 
 ## Why one calculation covers both rectangles
 
+RossRichardson previously recorded this symmetry in desk note #1050 and reported Lean lemmas in #1202. The new contribution here is the asymmetric interval calculation.
+
 Divide each concentration by its positive equilibrium value
 (y* = k/κ₂, z* = κ₃y*/κ₅, x* = κ₃y*/κ₄) and use time kt. Then
 
